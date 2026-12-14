@@ -34,7 +34,7 @@ services:
       start_period: 10s
 
   seq:
-    image: datalust/seq:2026.1.17526
+    image: datalust/seq:2026.2.17775
     environment:
       # Accepted by the owner. Individual licence: one person only (Seq EULA §16(g)).
       ACCEPT_EULA: "Y"
